@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const fs=require\\('fs'\\); const s=fs.readFileSync\\('advisor_edge_preview.html','utf8'\\); const css=\\(s.match\\(/<style>\\([\\\\s\\\\S]*?\\)<\\\\/style>/\\)||[]\\)[1]||''; const script=\\(s.match\\(/<script>\\([\\\\s\\\\S]*?\\)<\\\\/script>/\\)||[]\\)[1]||''; new Function\\(script\\); console.log\\({braceBalance:\\(css.match\\(/\\\\{/g\\)||[]\\).length-\\(css.match\\(/\\\\}/g\\)||[]\\).length, scriptParses:true}\\);\")",
+      "Bash(awk 'NR>=2650 && NR<=2710 && /@media/{print NR\": \"$0}' advisor_edge_preview.html)",
+      "Bash(awk 'NR>=2860 && NR<=2925 && /@media/{print NR\": \"$0}' advisor_edge_preview.html)",
+      "Bash(awk 'NR>=2600 && NR<=2930 && /@media/{print NR\": \"$0}' advisor_edge_preview.html)",
+      "Bash(ls .claude)",
+      "Bash(cat .claude/launch.json)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -s -I http://localhost:4174/advisor_edge_preview.html)",
+      "mcp__Claude_in_Chrome__list_connected_browsers",
+      "Bash(node -e \"const fs=require\\('fs'\\); const s=fs.readFileSync\\('advisor_edge_preview.html','utf8'\\); const css=\\(s.match\\(/<style>\\([\\\\s\\\\S]*?\\)<\\\\/style>/\\)||[]\\)[1]||''; const script=\\(s.match\\(/<script>\\([\\\\s\\\\S]*?\\)<\\\\/script>/\\)||[]\\)[1]||''; new Function\\(script\\); console.log\\({braceBalance:\\(css.match\\(/\\\\{/g\\)||[]\\).length-\\(css.match\\(/\\\\}/g\\)||[]\\).length}\\);\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"http://localhost:4174/assets/1 reason blog post.png\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"http://localhost:4174/assets/1%20reason%20blog%20post.png\")",
+      "Bash(awk -F: '$1>=3360 && $1<=3500')",
+      "Bash(awk 'NR>=4032 && NR<=4150 {print NR\": \"substr\\($0,1,150\\)}' advisor_edge_preview.html)",
+      "Bash(awk 'NR>=3306 && NR<=3624 && /grid-template-columns: 1fr|headline-grid|client-spotlight-frame|intel-band|feature-grid|event-grid/{print NR\": \"$0}' advisor_edge_preview.html)",
+      "Bash(python3 -c ' *)",
+      "Bash(awk '/\\\\.cal-month \\\\{/,/\\\\.cal-uni small \\\\{/' advisor_edge_preview.html)",
+      "Bash(curl -s -o /dev/null -w \"page: %{http_code}\\\\n\" \"http://localhost:4174/advisor_edge_preview.html\")",
+      "Bash(curl -s -o /dev/null -w \"Hero Image.jpg: %{http_code}\\\\n\" \"http://localhost:4174/assets/Hero%20Image.jpg\")",
+      "Bash(node -e \"const fs=require\\('fs'\\); const s=fs.readFileSync\\('advisor_edge_preview.html','utf8'\\); const css=\\(s.match\\(/<style>\\([\\\\s\\\\S]*?\\)<\\\\/style>/\\)||[]\\)[1]||''; console.log\\('braceBalance', \\(css.match\\(/\\\\{/g\\)||[]\\).length-\\(css.match\\(/\\\\}/g\\)||[]\\).length\\);\")",
+      "Read(//private/tmp/**)",
+      "Bash(curl -sL \"https://www.followupboss.com/blog\" -A \"Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120 Safari/537.36\" -o fub_blog.html -w \"HTTP %{http_code}, size %{size_download}\\\\n\" --max-time 30)",
+      "Bash(curl -sL \"https://cdn.prod.website-files.com/644fec6f9633da07ea1323cb/css/follow-up-boss-staging.shared.4b4860c22.min.css\" -o fub.css -w \"HTTP %{http_code}, size %{size_download}\\\\n\" --max-time 30)",
+      "Bash(sort -t: -k2)",
+      "Bash(uniq -c -f1)",
+      "Bash(node -e \"const fs=require\\('fs'\\); const s=fs.readFileSync\\('advisor_edge_preview.html','utf8'\\); const css=\\(s.match\\(/<style>\\([\\\\s\\\\S]*?\\)<\\\\/style>/\\)||[]\\)[1]||''; const script=\\(s.match\\(/<script>\\([\\\\s\\\\S]*?\\)<\\\\/script>/\\)||[]\\)[1]||''; new Function\\(script\\); console.log\\('braceBalance', \\(css.match\\(/\\\\{/g\\)||[]\\).length-\\(css.match\\(/\\\\}/g\\)||[]\\).length, 'scriptParses true'\\);\")",
+      "Bash(awk -F: '$2 > 4475')",
+      "Bash(awk -F: '{if \\($1+0 > 4475\\) print}')",
+      "Bash(awk -F: '{if \\($1+0 > 4709\\) print}')",
+      "Bash(grep -n \"*, \\\\*\\\\|reset\\\\|\\\\* {\" \"/Users/shawn.craig/Documents/Advisor Edge Redesign/advisor_edge_preview.html\")",
+      "Bash(awk -F: '{if \\($1+0 >= 4600 && $1+0 <= 4850\\) print}')",
+      "Bash(python3)"
+    ]
+  }
+}
